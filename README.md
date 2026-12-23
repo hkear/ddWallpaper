@@ -1,5 +1,8 @@
 # ddWallpaper 项目
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
+
+
 > 多点壁纸 —— HarmonyOS 壁纸平台（PC 官网 + FastAPI 后端）
 
 ## 项目结构
@@ -222,3 +225,7 @@ server {
 ---
 
 > 本文档生成日期：2026-08-11
+
+## License
+
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
